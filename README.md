@@ -15,6 +15,7 @@ Tudo que sai do **Open World — your universe, open source** nasce daqui. Quem 
 | [**brand/tokens.json**](brand/tokens.json) | Todos os valores, para apps (31 cores no escuro e 31 no claro, cantos, sombras, fontes, animações). |
 | [**brand/tokens.css**](brand/tokens.css) | Os mesmos valores como variáveis CSS, mais as peças básicas (`.card`, `.btn-primary`, `.pill`, `.micro-label`, `.gradient-text`, `.page-enter`), para sites. |
 | [**brand/logo.png**](brand/logo.png) | A marca: o anel em degradê. |
+| [**tools/brand_tokens.py**](tools/brand_tokens.py) | Gera os `tokens` a partir das cores do Open Optimizer. |
 | [**QUALITY.md**](QUALITY.md) | O padrão de qualidade: o portão automático que trava a publicação e o que conferir antes de cada envio. |
 
 ## Como usar num projeto
@@ -36,13 +37,13 @@ Tudo que sai do **Open World — your universe, open source** nasce daqui. Quem 
 
 Troque para `data-theme="light"` no modo claro. Quem pede menos movimento no sistema não vê animação.
 
-**App:** leia as cores de `brand/tokens.json` e coloque no projeto um teste que compara a paleta do app com esse arquivo, como o `brand_tokens_match_app` do [Open Optimizer](https://github.com/DaviSantosdonato/Open-optimizer).
+**App:** leia as cores de `brand/tokens.json` em vez de escrever cores soltas no código.
 
 **Antes de publicar:** siga o [QUALITY.md](QUALITY.md). Se uma etapa não passa, não publica.
 
 ## De onde vêm as cores
 
-O [Open Optimizer](https://github.com/DaviSantosdonato/Open-optimizer) é a fonte: as cores saem do código dele (`src/ui.rs`) pelo `tools/brand_tokens.py`, que grava os `tokens` aqui. Por isso não se edita `tokens.json` nem `tokens.css` à mão. O portão de qualidade do Open Optimizer baixa este repositório a cada envio e trava a publicação se o app e a identidade daqui ficarem diferentes.
+O [Open Optimizer](https://github.com/DaviSantosdonato/Open-optimizer) é a fonte: as cores saem do código dele (`src/ui.rs`). Com ele clonado ao lado deste repositório, `python tools/brand_tokens.py` lê a paleta de lá e grava os `tokens` aqui. Por isso não se edita `tokens.json` nem `tokens.css` à mão. O workflow [`brand.yml`](.github/workflows/brand.yml) refaz essa conta no GitHub a cada envio e todo dia, e avisa (fica vermelho) se o app e a identidade daqui ficarem diferentes.
 
 ## Projetos
 

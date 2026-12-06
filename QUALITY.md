@@ -11,7 +11,7 @@ O workflow [`release.yml`](https://github.com/DaviSantosdonato/Open-optimizer/bl
 | Etapa | O que garante |
 | --- | --- |
 | Compila com `--locked` | o código compila do zero, com as mesmas dependências testadas |
-| `cargo test` | os testes passam, incluindo `brand_tokens_match_app` (o app não pode divergir da identidade deste repositório) |
+| `cargo test` | os testes passam |
 | `--self-test` | o app abre, lê o estado de cada ajuste e fecha sem travar |
 | Scripts de PowerShell | todo script que o app pode rodar não tem erro de sintaxe (`tools/check_scripts.ps1`) |
 | Conferência do pacote | o `.exe` publicado e o `build.json` têm o mesmo SHA-256 |
@@ -51,7 +51,7 @@ O workflow [`quality.yml`](https://github.com/DaviSantosdonato/Open-optimizer/bl
 
 Todo projeto novo nasce com:
 
-- a identidade visual deste repositório (`brand/`): sites usam o `tokens.css`, apps leem o `tokens.json`, e um teste trava se o projeto divergir dele;
+- a identidade visual deste repositório (`brand/`): sites usam o `tokens.css`, apps leem o `tokens.json`, sem cor, canto ou sombra inventados fora dela;
 - este padrão de qualidade e os dois workflows (`release.yml` com o portão, `quality.yml`), copiados do Open Optimizer e ajustados;
 - atualização automática (como `src/update.rs`) e `build.json` publicado a cada push;
 - README em português com o que faz, prints e como baixar;

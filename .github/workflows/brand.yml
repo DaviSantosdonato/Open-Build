@@ -1,0 +1,30 @@
+# Confere que a identidade daqui (brand/tokens.*) é exatamente a paleta do Open Optimizer, a fonte das cores.
+# Se alguém mudar uma cor no app e esquecer de gerar os tokens de novo, este workflow fica vermelho.
+name: Identidade confere com o app
+
+on:
+  push:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # clones simples: os dois repositórios usam ids SHA-256, que o actions/checkout não baixa
+      - name: Baixar o Open Build e o Open Optimizer
+        run: |
+          git clone --depth 1 "https://github.com/${{ github.repository }}.git" .
+          git clone --depth 1 https://github.com/DaviSantosdonato/Open-optimizer.git ../Open-optimizer
+      - name: Gerar os tokens a partir do app
+        run: python3 tools/brand_tokens.py ../Open-optimizer
+      - name: Conferir que nada mudou
+        run: |
+          if ! git diff --exit-code -- brand; then
+            echo "::error::As cores do Open Optimizer mudaram: rode python tools/brand_tokens.py e faça commit dos tokens."
+            exit 1
+          fi

@@ -1,4 +1,4 @@
-/* Identidade visual do Open World. Gerado de brand/tokens.json pelo tools/brand_tokens.py do Open Optimizer: não edite à mão.
+/* Identidade visual do Open World. Gerado de brand/tokens.json por tools/brand_tokens.py: não edite à mão.
    Uso: <link rel="stylesheet" href="tokens.css"> e <html data-theme="dark"> (padrão) ou "light". */
 :root, [data-theme="dark"] {
   --bg: #101214;
