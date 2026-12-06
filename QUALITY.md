@@ -2,11 +2,11 @@
 
 O nível é o máximo, sem exceção. Cada push no `main` vira atualização no PC de todo mundo em poucas horas, então nada sai sem passar por tudo abaixo. Se uma etapa não passar, não publica: conserta primeiro.
 
-Vale para todo projeto do Open World. O [Open Optimizer](https://github.com/DaviSantosdonato/Open-optimizer) é o exemplo completo: os nomes de arquivo e de opções abaixo são dele, e cada projeto novo tem os seus equivalentes.
+Vale para todo projeto do Open World. O [Open Optimizer](https://github.com/OpenWorld-lab/Open-Optimizer) é o exemplo completo: os nomes de arquivo e de opções abaixo são dele, e cada projeto novo tem os seus equivalentes.
 
 ## 1. Portão automático (o GitHub trava sozinho)
 
-O workflow [`release.yml`](https://github.com/DaviSantosdonato/Open-optimizer/blob/main/.github/workflows/release.yml) roda estas etapas antes de publicar. Se qualquer uma falhar, **a versão não é publicada** e quem já tem o app continua na versão anterior, que funciona.
+O workflow [`release.yml`](https://github.com/OpenWorld-lab/Open-Optimizer/blob/main/.github/workflows/release.yml) roda estas etapas antes de publicar. Se qualquer uma falhar, **a versão não é publicada** e quem já tem o app continua na versão anterior, que funciona.
 
 | Etapa | O que garante |
 | --- | --- |
@@ -16,7 +16,7 @@ O workflow [`release.yml`](https://github.com/DaviSantosdonato/Open-optimizer/bl
 | Scripts de PowerShell | todo script que o app pode rodar não tem erro de sintaxe (`tools/check_scripts.ps1`) |
 | Conferência do pacote | o `.exe` publicado e o `build.json` têm o mesmo SHA-256 |
 
-O workflow [`quality.yml`](https://github.com/DaviSantosdonato/Open-optimizer/blob/main/.github/workflows/quality.yml) roda o mesmo portão em pull requests, para ninguém de fora mandar algo quebrado.
+O workflow [`quality.yml`](https://github.com/OpenWorld-lab/Open-Optimizer/blob/main/.github/workflows/quality.yml) roda o mesmo portão em pull requests, para ninguém de fora mandar algo quebrado.
 
 ## 2. Antes de cada push (você confere)
 

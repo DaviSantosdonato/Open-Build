@@ -1,7 +1,7 @@
 """Gera brand/tokens.json e brand/tokens.css a partir da paleta do Open Optimizer (src/ui.rs, Pal::new).
 
 O Open Optimizer é a fonte das cores. Mudou uma cor lá: com ele clonado ao lado deste repositório,
-rode `python tools/brand_tokens.py [pasta do Open Optimizer]` (padrão: ../Open-optimizer) e faça
+rode `python tools/brand_tokens.py [pasta do Open Optimizer]` (padrão: ../Open-Optimizer) e faça
 commit dos dois arquivos. O workflow `brand.yml` confere no GitHub que os dois continuam iguais.
 """
 import json
@@ -12,9 +12,9 @@ import sys
 from pathlib import Path
 
 BUILD = Path(__file__).resolve().parent.parent
-APP = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else BUILD.parent / "Open-optimizer"
+APP = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else BUILD.parent / "Open-Optimizer"
 if not (APP / "src" / "ui.rs").is_file():
-    sys.exit(f"Não achei o Open Optimizer em {APP}: clone https://github.com/DaviSantosdonato/Open-optimizer ao lado deste repositório ou passe a pasta.")
+    sys.exit(f"Não achei o Open Optimizer em {APP}: clone https://github.com/OpenWorld-lab/Open-Optimizer ao lado deste repositório ou passe a pasta.")
 SRC = (APP / "src" / "ui.rs").read_text(encoding="utf-8")
 
 

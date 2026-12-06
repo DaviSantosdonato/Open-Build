@@ -8,7 +8,7 @@ Tudo que sai do Open World (apps, site, imagens, documentação) usa esta identi
 - [`tokens.css`](tokens.css): os mesmos valores como variáveis CSS, mais as peças básicas (cartão, botão, selo, rótulo). Para sites.
 - [`logo.png`](logo.png): a marca (o anel em degradê).
 
-**Regra de ouro:** não invente cor, canto ou sombra fora daqui. Precisou de algo novo? Entra primeiro no [Open Optimizer](https://github.com/DaviSantosdonato/Open-optimizer) (`src/ui.rs`), que é a fonte das cores; depois, aqui, rode `python tools/brand_tokens.py` com ele clonado ao lado e faça commit dos arquivos gerados. O workflow `brand.yml` fica vermelho se o app e estes arquivos ficarem diferentes.
+**Regra de ouro:** não invente cor, canto ou sombra fora daqui. Precisou de algo novo? Entra primeiro no [Open Optimizer](https://github.com/OpenWorld-lab/Open-Optimizer) (`src/ui.rs`), que é a fonte das cores; depois, aqui, rode `python tools/brand_tokens.py` com ele clonado ao lado e faça commit dos arquivos gerados. O workflow `brand.yml` fica vermelho se o app e estes arquivos ficarem diferentes.
 
 ## A alma
 

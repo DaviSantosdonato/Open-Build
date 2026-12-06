@@ -19,9 +19,9 @@ jobs:
       - name: Baixar o Open Build e o Open Optimizer
         run: |
           git clone --depth 1 "https://github.com/${{ github.repository }}.git" .
-          git clone --depth 1 https://github.com/DaviSantosdonato/Open-optimizer.git ../Open-optimizer
+          git clone --depth 1 https://github.com/OpenWorld-lab/Open-Optimizer.git ../Open-Optimizer
       - name: Gerar os tokens a partir do app
-        run: python3 tools/brand_tokens.py ../Open-optimizer
+        run: python3 tools/brand_tokens.py ../Open-Optimizer
       - name: Conferir que nada mudou
         run: |
           if ! git diff --exit-code -- brand; then
