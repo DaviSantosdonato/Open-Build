@@ -132,4 +132,5 @@ No site, respeite quem pede menos movimento (`prefers-reduced-motion`); o `token
 - **Diga o que acontece de verdade**, inclusive o que não deu: "O upload ficou de fora desta vez: o servidor recusou o envio."
 - **Sem jargão sem explicação.** Se precisar de um termo técnico, explique na mesma frase.
 - **Nunca prometa o que não entrega.** Se o ajuste não muda nada neste PC, diga "Não se aplica a este PC".
+- **Parte paga:** os programas são open source e ponto. O serviço pago é opcional e aparece numa frase só, sem pedir desculpa.
 - **Marca:** "Open World — your universe, open source". Produtos no padrão **Open ___** (Open Optimizer, Open Forge…).
