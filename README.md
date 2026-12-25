@@ -1,9 +1,9 @@
-<p align="center"><img src="docs/banner.png" alt="Open Build" width="100%"></p>
+<div align="center"><img src="docs/banner.png" alt="Open Build" width="100%"></div>
 
-<p align="center"><img src="brand/logo.png" width="96" alt="Open World"></p>
+<div align="center"><img src="brand/logo.png" width="96" alt="Open World"></div>
 
-<h1 align="center">Open Build</h1>
-<p align="center"><b>Como se constrói no Open World.</b><br>Qualidade extrema, em tudo, sem exceção.</p>
+<div align="center"><h1>Open Build</h1></div>
+<div align="center"><b>Como se constrói no Open World.</b><br>Qualidade extrema, em tudo, sem exceção.</div>
 
 ---
 
@@ -32,8 +32,8 @@ Cada app tem a própria logo, desenhada pro que ele faz, e todas parecem irmãs.
 <table align="center">
 <tr>
 <td align="center"><img src="brand/logo.png" width="104" alt="Open World"><br><b>Open World</b><br>o planeta mascote</td>
-<td align="center"><img src="https://raw.githubusercontent.com/OpenWorld-lab/Open-LLMs/main/brand/logo.png" width="104" alt="Open LLMs"><br><b>Open LLMs</b><br>uma conversa com vida</td>
-<td align="center"><img src="https://raw.githubusercontent.com/OpenWorld-lab/Open-Optimizer/main/assets/icon.png" width="104" alt="Open Optimizer"><br><b>Open Optimizer</b><br>um raio em órbita</td>
+<td align="center"><img src="docs/logos/open-llms.png" width="104" alt="Open LLMs"><br><b>Open LLMs</b><br>uma conversa com vida</td>
+<td align="center"><img src="docs/logos/open-optimizer.png" width="104" alt="Open Optimizer"><br><b>Open Optimizer</b><br>um raio em órbita</td>
 </tr>
 </table>
 
