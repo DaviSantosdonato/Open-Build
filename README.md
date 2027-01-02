@@ -35,6 +35,10 @@ Cada app tem a própria logo, desenhada pro que ele faz, e todas parecem irmãs.
 <td align="center"><img src="docs/logos/open-llms.png" width="104" alt="Open LLMs"><br><b>Open LLMs</b><br>uma conversa com vida</td>
 <td align="center"><img src="docs/logos/open-optimizer.png" width="104" alt="Open Optimizer"><br><b>Open Optimizer</b><br>um raio em órbita</td>
 </tr>
+<tr>
+<td align="center"><img src="docs/logos/open-rustide.png" width="104" alt="Open RustIDE"><br><b>Open RustIDE</b><br>um caranguejo de olhos ciano</td>
+<td align="center"><img src="docs/logos/open-rustdock.png" width="104" alt="Open RustDock"><br><b>Open RustDock</b><br>uma baleia carregando blocos</td>
+</tr>
 </table>
 
 A receita: **fundo creme, um símbolo só, escuro, com um detalhe em ciano.** O guia completo está em [brand/BRAND.md](brand/BRAND.md#logos).
@@ -73,13 +77,16 @@ Troque para `data-theme="light"` no modo claro. Quem pede menos movimento no sis
 
 ## De onde vêm as cores
 
-O [Open Optimizer](https://github.com/OpenWorld-lab/Open-Optimizer) é a fonte das cores da interface: elas saem do código dele (`src/ui.rs`). Com ele clonado ao lado deste repositório, `python tools/brand_tokens.py` lê a paleta de lá e grava os `tokens` aqui. Por isso não se edita `tokens.json` nem `tokens.css` à mão. O workflow [`brand.yml`](.github/workflows/brand.yml) refaz essa conta no GitHub a cada envio e todo dia, e avisa (fica vermelho) se o app e a identidade daqui ficarem diferentes.
+O [Open Optimizer](https://open-world-lab.vercel.app/open-optimizer.html) é a fonte das cores da interface: elas saem do código dele (`src/ui.rs`). Com ele clonado ao lado deste repositório, `python tools/brand_tokens.py` lê a paleta de lá e grava os `tokens` aqui. Por isso não se edita `tokens.json` nem `tokens.css` à mão. O workflow [`brand.yml`](.github/workflows/brand.yml) refaz essa conta no GitHub a cada envio e todo dia, e avisa (fica vermelho) se o app e a identidade daqui ficarem diferentes. O código do Open Optimizer está fora do ar por enquanto; até ele voltar, essa conta não roda e o aviso fica vermelho.
 
 ## Projetos
 
-- [**Open LLMs**](https://github.com/OpenWorld-lab/Open-LLMs): IAs rodando no seu PC, com app, terminal e agente.
-- [**Open Optimizer**](https://github.com/OpenWorld-lab/Open-Optimizer): deixa o Windows mais rápido, com cada ajuste explicado e reversível.
-- [**Open Office**](https://github.com/OpenWorld-lab/Open-Office): notas, textos, planilhas, slides, e-mail e conversas num app só.
+- [**Open LLMs**](https://gitlab.com/openworld-lab-group/Open-LLMs): IAs rodando no seu PC, com app, terminal e agente.
+- [**Open RustIDE**](https://gitlab.com/openworld-lab-group/Open-RustIDE): editor de código nativo, com depuração, testes, Git e a IA que você escolher.
+- [**Open RustDock**](https://gitlab.com/openworld-lab-group/Open-RustDock): contêineres com motor próprio, Kubernetes e um Hub para o time.
+- [**Open Office**](https://gitlab.com/openworld-lab-group/Open-Office): notas, textos, planilhas, slides, e-mail e conversas num app só.
+- [**Open Optimizer**](https://open-world-lab.vercel.app/open-optimizer.html): deixa o Windows mais rápido, com cada ajuste explicado e reversível. Download em breve.
+- [**O site**](https://open-world-lab.vercel.app/): todos os programas, com downloads e blog.
 
 ## Licença
 
